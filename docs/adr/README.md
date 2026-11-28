@@ -12,3 +12,4 @@ Each ADR has the sections **Status**, **Context**, **Decision** and **Consequenc
 | [0004](0004-speech-document-model.md) | Speech document model | accepted |
 | [0005](0005-first-deployment-on-a-raspberry-pi.md) | First deployment on a Raspberry Pi, one environment | accepted |
 | [0006](0006-pull-based-deployment-from-the-infra-repo.md) | Pull-based deployment from the infra repo | accepted |
+| [0007](0007-scheduled-sync-of-new-protocols.md) | Scheduled sync of new protocols and a central log | accepted |
