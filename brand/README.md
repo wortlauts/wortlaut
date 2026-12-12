@@ -117,8 +117,8 @@ Taglines: German "suche in reden des deutschen bundestags", English "Search Germ
 
 ## Licence
 
-Fonts: SIL Open Font License 1.1 (see `fonts/`). Code in `source/`: same licence as the rest of the repository once chosen.
-Logo and symbol: decide before the repository goes public. Suggestion: keep the logo files outside the code licence (all rights reserved by the project owner, use allowed to refer to Wortlaut) so forks cannot present themselves as the original project.
+Logo, symbol, icons, social images and the overview (`logo/`, `icon/`, `social/`, `OVERVIEW.html`, `OVERVIEW.pdf`): copyright 2026 doc.void, all rights reserved. They are not part of the MIT licence of the repository.
+Fonts: SIL Open Font License 1.1 (see `fonts/`). Tokens and the code in `source/`: MIT licence of the repository.
 
 ## Rebuilding
 

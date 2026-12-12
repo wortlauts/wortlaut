@@ -46,6 +46,10 @@ The workspace file lists only the repos that exist; add a folder entry when you 
 
 Source data are the official plenary protocols of the Bundestag, which are official works and not protected by copyright (section 5 UrhG). Bundestag audio and video are only ever linked, never hosted. Details and sources are in [docs/data-sources.md](docs/data-sources.md). This is not legal advice.
 
+## Licence
+
+Code and documentation are released under the [MIT licence](LICENSE). The brand assets in [brand](brand) (logo, symbol, icons, social images and the overview) are copyright 2026 doc.void, all rights reserved, and are not part of the MIT licence. The fonts keep their SIL Open Font License 1.1.
+
 ## Language
 
 Everything technical (repo names, code, routes, JSON fields, commits, issues, ADRs, READMEs) is in English. Only the user interface is German.
